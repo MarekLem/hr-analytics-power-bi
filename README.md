@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36281829/README.md)
 # HR Analytics Dashboard (Power BI)
 
 An interactive Power BI report that brings together three HR areas in one place: **workforce overview**, **training & development** and **recruitment**. The report is built on a star-style data model, custom DAX measures, Power Query transformations and a Figma-designed interface (custom page backgrounds, sidebar navigation, pop-out filter panels, drill-through and tooltip pages).
@@ -264,4 +263,4 @@ The definitions of these measures are available in the `.pbix` file.
 ## Author
 
 **Your Name**  
-[LinkedIn](www.linkedin.com/in/marek-lemański-14a673412) · [GitHub](https://github.com/MarekLem)
+[LinkedIn](https://www.linkedin.com/in/marek-lemański-14a673412) · [GitHub](https://github.com/MarekLem)
