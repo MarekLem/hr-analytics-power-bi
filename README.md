@@ -4,7 +4,7 @@ An interactive Power BI report that brings together three HR areas in one place:
 
 > **Status:** completed portfolio project · **Tool:** Power BI Desktop · **Design:** Figma · **Canvas:** 1280 × 720
 
-<!-- Add a cover screenshot here -->
+
 ![Overview](docs/images/overview.png)
 
 ---
@@ -50,7 +50,7 @@ The report is designed to answer questions an HR manager would ask:
 
 Navigation between pages uses the sidebar buttons; **Overview**, **Training** and **Recruitment** have a filter button that opens a pop-out slicer panel (implemented with bookmarks).
 
-<!-- Add one screenshot per page -->
+
 | Training | Recruitment |
 |---|---|
 | ![Training](docs/images/training.png) | ![Recruitment](docs/images/recruitment.png) |
@@ -98,7 +98,7 @@ Key relationships:
 - `EmployeeData[Start Date]` → `Dates[Date]` (inactive; used in time-based measures).
 - `EmployeeData` ↔ `EmployeeEngagementSurvey` and `DepartmentEngagementScore` on employee and department keys.
 
-<!-- Add a screenshot of the model view -->
+
 ![Data model](docs/images/data-model.png)
 
 ## Data preparation (Power Query)
@@ -259,4 +259,4 @@ Job Title Rank Key =
 ## Author
 
 **Your Name**  
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/)
+[LinkedIn](www.linkedin.com/in/marek-lemański-14a673412/) · [GitHub](https://github.com/MarekLem/)
