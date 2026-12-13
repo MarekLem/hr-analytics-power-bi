@@ -264,4 +264,4 @@ The definitions of these measures are available in the `.pbix` file.
 ## Author
 
 **Your Name**  
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/MarekLem)
+[LinkedIn](www.linkedin.com/in/marek-lemański-14a673412) · [GitHub](https://github.com/MarekLem)
